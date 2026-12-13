@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "J.A.R.V.I.S. Assistant",
+  "short_name": "J.A.R.V.I.S.",
+  "description": "Особистий AI-помічник — прототип",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "icons": []
+}

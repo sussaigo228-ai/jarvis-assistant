@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="J.A.R.V.I.S. — персональний AI-помічник">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>J.A.R.V.I.S.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="orb small"><span></span></div>
+      <div><p class="eyebrow">PERSONAL ASSISTANT</p><h1>J.A.R.V.I.S.</h1><p class="status"><i></i> SYSTEM ONLINE · LOCAL DEMO</p></div>
+      <button id="clear" class="ghost" title="Очистити чат">↻</button>
+    </header>
+    <section class="reactor-wrap" aria-label="Реактор JARVIS">
+      <div class="ring ring-a"></div><div class="ring ring-b"></div><div class="ring ring-c"></div>
+      <div class="orb"><span></span></div>
+      <p class="reactor-label">J.A.R.V.I.S. CORE</p>
+    </section>
+    <section class="chat" id="chat" aria-live="polite">
+      <article class="message assistant"><b>J.A.R.V.I.S.</b><p>Вітаю. Я готовий приймати текст і файли. Зараз це локальний прототип: він не надсилає твої дані в інтернет і ще не підключений до справжньої AI-моделі.</p></article>
+    </section>
+    <div id="fileinfo" class="fileinfo"></div>
+    <form id="composer">
+      <label class="attach" for="file">＋</label><input id="file" type="file" accept="image/*,.pdf,.txt" hidden>
+      <textarea id="prompt" rows="1" placeholder="Напиши повідомлення J.A.R.V.I.S...." required></textarea>
+      <button class="send" type="submit" aria-label="Надіслати">➤</button>
+    </form>
+    <footer>Прототип v0.1 · Працює в браузері</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
